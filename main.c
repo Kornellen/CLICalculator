@@ -53,10 +53,10 @@ double prepare_operation(const enum MathOperation operation, struct NeededParame
         break;
     case DIV:
         if (param.b == 0) {
-            perror("Dividing by 0 is not possible");
-            // printf("Error: Dividing by 0 is not possible\n"); 
+            printf("Error: Dividing by 0 is not possible\n"); 
             exit(EXIT_FAILURE);
         }
+
         result = param.a / param.b;    
         break;
     case MOD:
